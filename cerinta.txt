@@ -1,0 +1,13 @@
+citeşte n
+ nr<-0; d<-2
+┌cât timp d*d≤n execută
+│ p<-0
+│┌cât timp n%d=0 execută
+││ p<-1; n<-[n/d]
+│└■
+│ nr<-nr+p; d<-d+1
+└■
+┌dacă n≠1 atunci
+│ nr<-nr+1
+└■
+scrie nr
